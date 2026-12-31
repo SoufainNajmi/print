@@ -1,5 +1,5 @@
 
-n = 7
+n = int(input("entrer un nombre "))
 for i in range(1,11):
-    t = 7 * i
-    print(f" 7 x {i} = {t}")
+    t = n * i
+    print(f" {n} x {i} = {t}")
